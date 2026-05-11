@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busca de CEP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="todocard">   
+        <div class="titulo"> 
+            <h2>Busca de CEP </h2>
+            <input type="text" id="campoBusca" placeholder="000-0000">
+            <button id="btnBuscar">Buscar</button>
+        </div>
+
+        <div id="resultado" class="escondido"> 
+            <p><strong>CEP:</strong> <span id="cepcep"></span></p>
+            <p><strong>logradouro:</strong> <span id="ceplogradouro"></span></p>
+            <p><strong>Bairro:</strong> <span id="cepBairro"></span></p>
+            <p><strong>Cidade:</strong> <span id="cepCidade"></span></p>
+            <p><strong>Estado:</strong> <span id="cepEstado"></span></p>
+        </div>
+
+        <div id="msgErro" class="escondido">
+            Cep nao encontrado
+        </div>
+    </div>
+    
+   
+    <script src="script.js"></script>
+</body>
+</html>
