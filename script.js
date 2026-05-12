@@ -6,12 +6,7 @@ const msgErro = document.getElementById('msgErro');
 async function buscarCep() {
     
     const cep = campoBusca.value.replace(/\D/g, '');
-
-    if (cep.length !== 8) {
-        alert('Digite um CEP!');
-        return;
-    }
-
+  
     try {
         const resposta = await fetch(`https://viacep.com.br/ws/${cep}/json/`);
         const dados = await resposta.json();
@@ -34,6 +29,7 @@ async function buscarCep() {
 }
 
 btnBuscar.addEventListener('click', buscarCep);
+
 campoBusca.addEventListener('keypress', (e) => {
     if (e.key === 'Enter') buscarCep();
 });
